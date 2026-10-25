@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.log
+.firebase/
+functions/.env.local
+functions/.secret.local
+
+# Gradle output from local native modules
+apps/provider/modules/*/android/build/
+.gradle/

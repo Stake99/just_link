@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["NfcShareModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.nfcshare.NfcShareModule"]
+  }
+}
