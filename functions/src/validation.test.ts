@@ -14,6 +14,10 @@ test('toE164 normalises international numbers and rejects local ones', () => {
   assert.equal(toE164('+12'), null);
 });
 
+test('toE164 strips brackets and dots', () => {
+  assert.equal(toE164('+27 (82) 123.4567'), '+27821234567');
+});
+
 test('parseEnquiry validates fields and requires consent', () => {
   const ok = parseEnquiry({ slug: 'Acme', clientName: ' Thandi ', clientPhone: '+27821234567', message: 'Hi', consent: true });
   assert.deepEqual(ok, { slug: 'acme', clientName: 'Thandi', clientPhone: '+27821234567', message: 'Hi', consent: true });
